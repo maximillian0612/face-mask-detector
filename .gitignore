@@ -1,0 +1,21 @@
+# Raw dataset -- not needed by the deployed app (only models/ is loaded
+# at runtime). Keep mask-dataset.zip locally to retrain if needed.
+data/
+mask-dataset.zip
+
+# MobileNetV2 weights cache -- baked into models/mask_classifier.keras
+# already; train.py re-downloads this automatically if needed.
+weights/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Extracted dataset folder (face images) -- kept local, not in repo
+mask-dataset/

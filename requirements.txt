@@ -1,0 +1,9 @@
+numpy==2.4.4
+pillow==12.1.1
+matplotlib==3.10.8
+scikit-learn==1.8.0
+tensorflow-cpu==2.21.0
+opencv-python-headless==4.13.0.92
+streamlit==1.61.1
+streamlit-webrtc==0.77.0
+av==17.1.0
